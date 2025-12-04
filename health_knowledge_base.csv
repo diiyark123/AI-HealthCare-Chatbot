@@ -1,0 +1,505 @@
+question,answer,category
+What are the symptoms of flu?,"The symptoms of flu include: fever,cough,sore throat,runny or stuffy nose,muscle aches,headache,fatigue.",Disease Symptoms
+What are flu symptoms?,"Symptoms of flu include: fever,cough,sore throat,runny or stuffy nose,muscle aches,headache,fatigue.",Disease Symptoms
+How is flu treated?,"flu can be treated with: over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for flu?,"Treatment for flu includes: over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for flu?,"For flu, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of flu?,flu has a low (0.1% risk level.,Risk Assessment
+What are the symptoms of bronchitis?,"The symptoms of bronchitis include: cough,mucus production,shortness of breath,chest pain.",Disease Symptoms
+What are bronchitis symptoms?,"Symptoms of bronchitis include: cough,mucus production,shortness of breath,chest pain.",Disease Symptoms
+How is bronchitis treated?,"bronchitis can be treated with: antibiotics,over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for bronchitis?,"Treatment for bronchitis includes: antibiotics,over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for bronchitis?,"For bronchitis, you should consult: family doctor,pulmonologist.",Medical Consultation
+What is the risk level of bronchitis?,bronchitis has a low (0.5% risk level.,Risk Assessment
+What are the symptoms of pneumonia?,"The symptoms of pneumonia include: fever,cough,shortness of breath,chest pain,fatigue.",Disease Symptoms
+What are pneumonia symptoms?,"Symptoms of pneumonia include: fever,cough,shortness of breath,chest pain,fatigue.",Disease Symptoms
+How is pneumonia treated?,"pneumonia can be treated with: antibiotics,over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for pneumonia?,"Treatment for pneumonia includes: antibiotics,over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for pneumonia?,"For pneumonia, you should consult: family doctor,pulmonologist.",Medical Consultation
+What is the risk level of pneumonia?,pneumonia has a moderate risk level.,Risk Assessment
+What are the symptoms of heart attack?,"The symptoms of heart attack include: chest pain,shortness of breath,nausea,vomiting,lightheadedness,sweating.",Disease Symptoms
+What are heart attack symptoms?,"Symptoms of heart attack include: chest pain,shortness of breath,nausea,vomiting,lightheadedness,sweating.",Disease Symptoms
+How is heart attack treated?,heart attack can be treated with: emergency medical services.,Treatment & Cure
+What is the treatment for heart attack?,Treatment for heart attack includes: emergency medical services.,Treatment & Cure
+Which doctor should I see for heart attack?,"For heart attack, you should consult: cardiologist.",Medical Consultation
+What is the risk level of heart attack?,heart attack has a high risk level.,Risk Assessment
+What are the symptoms of stroke?,"The symptoms of stroke include: sudden weakness,numbness on one side of the body,confusion,difficulty speaking,trouble seeing in one eye,severe headache.",Disease Symptoms
+What are stroke symptoms?,"Symptoms of stroke include: sudden weakness,numbness on one side of the body,confusion,difficulty speaking,trouble seeing in one eye,severe headache.",Disease Symptoms
+How is stroke treated?,stroke can be treated with: emergency medical services.,Treatment & Cure
+What is the treatment for stroke?,Treatment for stroke includes: emergency medical services.,Treatment & Cure
+Which doctor should I see for stroke?,"For stroke, you should consult: neurologist.",Medical Consultation
+What is the risk level of stroke?,stroke has a high risk level.,Risk Assessment
+What are the symptoms of cancer?,"The symptoms of cancer include: lump,unexplained weight loss,fatigue,changes in bowel,bladder habits,persistent cough,indigestion,unexplained bleeding or discharge.",Disease Symptoms
+What are cancer symptoms?,"Symptoms of cancer include: lump,unexplained weight loss,fatigue,changes in bowel,bladder habits,persistent cough,indigestion,unexplained bleeding or discharge.",Disease Symptoms
+How is cancer treated?,"cancer can be treated with: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+What is the treatment for cancer?,"Treatment for cancer includes: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+Which doctor should I see for cancer?,"For cancer, you should consult: oncologist.",Medical Consultation
+What is the risk level of cancer?,cancer has a varies depending on the type of cancer risk level.,Risk Assessment
+What are the symptoms of diabetes?,"The symptoms of diabetes include: increased thirst,frequent urination,unexplained weight loss,fatigue,blurred vision,cuts that are slow to heal.",Disease Symptoms
+What are diabetes symptoms?,"Symptoms of diabetes include: increased thirst,frequent urination,unexplained weight loss,fatigue,blurred vision,cuts that are slow to heal.",Disease Symptoms
+How is diabetes treated?,"diabetes can be treated with: diet,exercise,medication.",Treatment & Cure
+What is the treatment for diabetes?,"Treatment for diabetes includes: diet,exercise,medication.",Treatment & Cure
+Which doctor should I see for diabetes?,"For diabetes, you should consult: endocrinologist.",Medical Consultation
+What is the risk level of diabetes?,diabetes has a high risk level.,Risk Assessment
+What are the symptoms of alzheimer's disease?,"The symptoms of alzheimer's disease include: memory loss,confusion,difficulty thinking,changes in personality or behavior.",Disease Symptoms
+What are alzheimer's disease symptoms?,"Symptoms of alzheimer's disease include: memory loss,confusion,difficulty thinking,changes in personality or behavior.",Disease Symptoms
+How is alzheimer's disease treated?,"alzheimer's disease can be treated with: there is no cure for alzheimer's disease,but there are treatments that can help manage the symptoms.",Treatment & Cure
+What is the treatment for alzheimer's disease?,"Treatment for alzheimer's disease includes: there is no cure for alzheimer's disease,but there are treatments that can help manage the symptoms.",Treatment & Cure
+Which doctor should I see for alzheimer's disease?,"For alzheimer's disease, you should consult: neurologist.",Medical Consultation
+What is the risk level of alzheimer's disease?,alzheimer's disease has a high risk level.,Risk Assessment
+What are the symptoms of arthritis?,"The symptoms of arthritis include: pain,stiffness,swelling,inflammation in the joints.",Disease Symptoms
+What are arthritis symptoms?,"Symptoms of arthritis include: pain,stiffness,swelling,inflammation in the joints.",Disease Symptoms
+How is arthritis treated?,"arthritis can be treated with: medication,physical therapy,lifestyle changes.",Treatment & Cure
+What is the treatment for arthritis?,"Treatment for arthritis includes: medication,physical therapy,lifestyle changes.",Treatment & Cure
+Which doctor should I see for arthritis?,"For arthritis, you should consult: rheumatologist.",Medical Consultation
+What is the risk level of arthritis?,arthritis has a varies depending on the type of arthritis risk level.,Risk Assessment
+What are the symptoms of adenovirus?,"The symptoms of adenovirus include: fever,sore throat,cough,conjunctivitis,rash,pink eye.",Disease Symptoms
+What are adenovirus symptoms?,"Symptoms of adenovirus include: fever,sore throat,cough,conjunctivitis,rash,pink eye.",Disease Symptoms
+How is adenovirus treated?,"adenovirus can be treated with: antibiotics,over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for adenovirus?,"Treatment for adenovirus includes: antibiotics,over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for adenovirus?,"For adenovirus, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of adenovirus?,adenovirus has a low risk level.,Risk Assessment
+What are the symptoms of aflatoxicosis?,"The symptoms of aflatoxicosis include: vomiting,diarrhea,jaundice,liver damage,death.",Disease Symptoms
+What are aflatoxicosis symptoms?,"Symptoms of aflatoxicosis include: vomiting,diarrhea,jaundice,liver damage,death.",Disease Symptoms
+How is aflatoxicosis treated?,"aflatoxicosis can be treated with: there is no cure for aflatoxicosis,but treatment may include supportive care,liver transplantation.",Treatment & Cure
+What is the treatment for aflatoxicosis?,"Treatment for aflatoxicosis includes: there is no cure for aflatoxicosis,but treatment may include supportive care,liver transplantation.",Treatment & Cure
+Which doctor should I see for aflatoxicosis?,"For aflatoxicosis, you should consult: gastroenterologist.",Medical Consultation
+What is the risk level of aflatoxicosis?,aflatoxicosis has a high risk level.,Risk Assessment
+What are the symptoms of alcoholism?,"The symptoms of alcoholism include: physical dependence on alcohol,tolerance to alcohol,withdrawal symptoms,impaired judgment,memory problems,liver damage,heart disease,cancer.",Disease Symptoms
+What are alcoholism symptoms?,"Symptoms of alcoholism include: physical dependence on alcohol,tolerance to alcohol,withdrawal symptoms,impaired judgment,memory problems,liver damage,heart disease,cancer.",Disease Symptoms
+How is alcoholism treated?,"alcoholism can be treated with: treatment for alcoholism may include counseling,medication,support groups.",Treatment & Cure
+What is the treatment for alcoholism?,"Treatment for alcoholism includes: treatment for alcoholism may include counseling,medication,support groups.",Treatment & Cure
+Which doctor should I see for alcoholism?,"For alcoholism, you should consult: psychiatrist,addiction specialist.",Medical Consultation
+What is the risk level of alcoholism?,alcoholism has a high risk level.,Risk Assessment
+What are the symptoms of allergic rhinitis?,"The symptoms of allergic rhinitis include: runny nose,sneezing,itchy eyes,itchy nose,throat,palate.",Disease Symptoms
+What are allergic rhinitis symptoms?,"Symptoms of allergic rhinitis include: runny nose,sneezing,itchy eyes,itchy nose,throat,palate.",Disease Symptoms
+How is allergic rhinitis treated?,"allergic rhinitis can be treated with: over-the-counter medications,allergy shots.",Treatment & Cure
+What is the treatment for allergic rhinitis?,"Treatment for allergic rhinitis includes: over-the-counter medications,allergy shots.",Treatment & Cure
+Which doctor should I see for allergic rhinitis?,"For allergic rhinitis, you should consult: allergist.",Medical Consultation
+What is the risk level of allergic rhinitis?,allergic rhinitis has a low risk level.,Risk Assessment
+What are the symptoms of anemia?,"The symptoms of anemia include: fatigue,shortness of breath,pale skin,lightheadedness,dizziness.",Disease Symptoms
+What are anemia symptoms?,"Symptoms of anemia include: fatigue,shortness of breath,pale skin,lightheadedness,dizziness.",Disease Symptoms
+How is anemia treated?,anemia can be treated with: .,Treatment & Cure
+What is the treatment for anemia?,Treatment for anemia includes: .,Treatment & Cure
+Which doctor should I see for anemia?,"For anemia, you should consult: hematologist.",Medical Consultation
+What is the risk level of anemia?,anemia has a varies depending on the type of anemia risk level.,Risk Assessment
+What are the symptoms of anxiety disorder?,"The symptoms of anxiety disorder include: excessive worry,fear,anxiety that interfere with daily life.",Disease Symptoms
+What are anxiety disorder symptoms?,"Symptoms of anxiety disorder include: excessive worry,fear,anxiety that interfere with daily life.",Disease Symptoms
+How is anxiety disorder treated?,"anxiety disorder can be treated with: treatment for anxiety disorders may include therapy,medication,combination of both.",Treatment & Cure
+What is the treatment for anxiety disorder?,"Treatment for anxiety disorder includes: treatment for anxiety disorders may include therapy,medication,combination of both.",Treatment & Cure
+Which doctor should I see for anxiety disorder?,"For anxiety disorder, you should consult: psychologist,psychiatrist.",Medical Consultation
+What is the risk level of anxiety disorder?,anxiety disorder has a varies depending on the type of anxiety disorder risk level.,Risk Assessment
+What are the symptoms of appendicitis?,"The symptoms of appendicitis include: pain in the lower right abdomen,nausea,vomiting,fever.",Disease Symptoms
+What are appendicitis symptoms?,"Symptoms of appendicitis include: pain in the lower right abdomen,nausea,vomiting,fever.",Disease Symptoms
+How is appendicitis treated?,appendicitis can be treated with: appendectomy.,Treatment & Cure
+What is the treatment for appendicitis?,Treatment for appendicitis includes: appendectomy.,Treatment & Cure
+Which doctor should I see for appendicitis?,"For appendicitis, you should consult: surgeon.",Medical Consultation
+What is the risk level of appendicitis?,appendicitis has a high risk level.,Risk Assessment
+What are the symptoms of asperger syndrome?,"The symptoms of asperger syndrome include: difficulty with social interaction,repetitive behaviors,restricted interests.",Disease Symptoms
+What are asperger syndrome symptoms?,"Symptoms of asperger syndrome include: difficulty with social interaction,repetitive behaviors,restricted interests.",Disease Symptoms
+How is asperger syndrome treated?,"asperger syndrome can be treated with: there is no cure for asperger syndrome,but there are treatments that can help manage the symptoms.",Treatment & Cure
+What is the treatment for asperger syndrome?,"Treatment for asperger syndrome includes: there is no cure for asperger syndrome,but there are treatments that can help manage the symptoms.",Treatment & Cure
+Which doctor should I see for asperger syndrome?,"For asperger syndrome, you should consult: psychologist,psychiatrist.",Medical Consultation
+What is the risk level of asperger syndrome?,asperger syndrome has a varies risk level.,Risk Assessment
+What are the symptoms of asthma?,"The symptoms of asthma include: wheezing,shortness of breath,coughing,chest tightness.",Disease Symptoms
+What are asthma symptoms?,"Symptoms of asthma include: wheezing,shortness of breath,coughing,chest tightness.",Disease Symptoms
+How is asthma treated?,"asthma can be treated with: treatment for asthmmay include medication,lifestyle changes,allergy shots.",Treatment & Cure
+What is the treatment for asthma?,"Treatment for asthma includes: treatment for asthmmay include medication,lifestyle changes,allergy shots.",Treatment & Cure
+Which doctor should I see for asthma?,"For asthma, you should consult: allergist,pulmonologist.",Medical Consultation
+What is the risk level of asthma?,asthma has a varies risk level.,Risk Assessment
+What are the symptoms of bacterial meningitis?,"The symptoms of bacterial meningitis include: fever,headache,stiff neck,nausea,vomiting,sensitivity to light.",Disease Symptoms
+What are bacterial meningitis symptoms?,"Symptoms of bacterial meningitis include: fever,headache,stiff neck,nausea,vomiting,sensitivity to light.",Disease Symptoms
+How is bacterial meningitis treated?,bacterial meningitis can be treated with: antibiotics.,Treatment & Cure
+What is the treatment for bacterial meningitis?,Treatment for bacterial meningitis includes: antibiotics.,Treatment & Cure
+Which doctor should I see for bacterial meningitis?,"For bacterial meningitis, you should consult: neurologist,neurosurgeon.",Medical Consultation
+What is the risk level of bacterial meningitis?,bacterial meningitis has a high risk level.,Risk Assessment
+What are the symptoms of bipolar disorder?,"The symptoms of bipolar disorder include: extreme mood swings,from manito depression.",Disease Symptoms
+What are bipolar disorder symptoms?,"Symptoms of bipolar disorder include: extreme mood swings,from manito depression.",Disease Symptoms
+How is bipolar disorder treated?,"bipolar disorder can be treated with: treatment for bipolar disorder may include medication,therapy,combination of both.",Treatment & Cure
+What is the treatment for bipolar disorder?,"Treatment for bipolar disorder includes: treatment for bipolar disorder may include medication,therapy,combination of both.",Treatment & Cure
+Which doctor should I see for bipolar disorder?,"For bipolar disorder, you should consult: psychologist,psychiatrist.",Medical Consultation
+What is the risk level of bipolar disorder?,bipolar disorder has a varies risk level.,Risk Assessment
+What are the symptoms of bladder cancer?,"The symptoms of bladder cancer include: blood in the urine,pain or burning when urinating,frequent urination,urgency to urinate,incontinence.",Disease Symptoms
+What are bladder cancer symptoms?,"Symptoms of bladder cancer include: blood in the urine,pain or burning when urinating,frequent urination,urgency to urinate,incontinence.",Disease Symptoms
+How is bladder cancer treated?,"bladder cancer can be treated with: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+What is the treatment for bladder cancer?,"Treatment for bladder cancer includes: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+Which doctor should I see for bladder cancer?,"For bladder cancer, you should consult: urologist.",Medical Consultation
+What is the risk level of bladder cancer?,bladder cancer has a high risk level.,Risk Assessment
+What are the symptoms of blood clot?,"The symptoms of blood clot include: pain,swelling,redness,warmth,tenderness in the affected area,shortness of breath,chest pain,difficulty breathing,coughing up blood.",Disease Symptoms
+What are blood clot symptoms?,"Symptoms of blood clot include: pain,swelling,redness,warmth,tenderness in the affected area,shortness of breath,chest pain,difficulty breathing,coughing up blood.",Disease Symptoms
+How is blood clot treated?,"blood clot can be treated with: treatment for blood clot may include medication,surgery,combination of both.",Treatment & Cure
+What is the treatment for blood clot?,"Treatment for blood clot includes: treatment for blood clot may include medication,surgery,combination of both.",Treatment & Cure
+Which doctor should I see for blood clot?,"For blood clot, you should consult: cardiologist,hematologist.",Medical Consultation
+What is the risk level of blood clot?,blood clot has a high risk level.,Risk Assessment
+What are the symptoms of bursitis?,"The symptoms of bursitis include: pain,swelling,inflammation in bursa,which is small sac of fluid that cushions joints.",Disease Symptoms
+What are bursitis symptoms?,"Symptoms of bursitis include: pain,swelling,inflammation in bursa,which is small sac of fluid that cushions joints.",Disease Symptoms
+How is bursitis treated?,"bursitis can be treated with: medication,rest,ice,compression,elevation.",Treatment & Cure
+What is the treatment for bursitis?,"Treatment for bursitis includes: medication,rest,ice,compression,elevation.",Treatment & Cure
+Which doctor should I see for bursitis?,"For bursitis, you should consult: family doctor,orthopedist.",Medical Consultation
+What is the risk level of bursitis?,bursitis has a varies depending on the bursa risk level.,Risk Assessment
+What are the symptoms of cervical cancer?,"The symptoms of cervical cancer include: abnormal pap test results,abnormal vaginal bleeding,pain during sex.",Disease Symptoms
+What are cervical cancer symptoms?,"Symptoms of cervical cancer include: abnormal pap test results,abnormal vaginal bleeding,pain during sex.",Disease Symptoms
+How is cervical cancer treated?,"cervical cancer can be treated with: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+What is the treatment for cervical cancer?,"Treatment for cervical cancer includes: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+Which doctor should I see for cervical cancer?,"For cervical cancer, you should consult: gynecologist.",Medical Consultation
+What is the risk level of cervical cancer?,cervical cancer has a high risk level.,Risk Assessment
+What are the symptoms of chickenpox?,"The symptoms of chickenpox include: rash,fever,headache,muscle aches,fatigue.",Disease Symptoms
+What are chickenpox symptoms?,"Symptoms of chickenpox include: rash,fever,headache,muscle aches,fatigue.",Disease Symptoms
+How is chickenpox treated?,"chickenpox can be treated with: antiviral medication,over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for chickenpox?,"Treatment for chickenpox includes: antiviral medication,over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for chickenpox?,"For chickenpox, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of chickenpox?,chickenpox has a low risk level.,Risk Assessment
+What are the symptoms of chronic obstructive pulmonary disease (copd)?,"The symptoms of chronic obstructive pulmonary disease (copd) include: chronic bronchitis,emphysema.",Disease Symptoms
+What are chronic obstructive pulmonary disease (copd) symptoms?,"Symptoms of chronic obstructive pulmonary disease (copd) include: chronic bronchitis,emphysema.",Disease Symptoms
+How is chronic obstructive pulmonary disease (copd) treated?,"chronic obstructive pulmonary disease (copd) can be treated with: treatment for copd may include medication,lifestyle changes,oxygen therapy.",Treatment & Cure
+What is the treatment for chronic obstructive pulmonary disease (copd)?,"Treatment for chronic obstructive pulmonary disease (copd) includes: treatment for copd may include medication,lifestyle changes,oxygen therapy.",Treatment & Cure
+Which doctor should I see for chronic obstructive pulmonary disease (copd)?,"For chronic obstructive pulmonary disease (copd), you should consult: pulmonologist.",Medical Consultation
+What is the risk level of chronic obstructive pulmonary disease (copd)?,chronic obstructive pulmonary disease (copd) has a varies depending on the type of copd risk level.,Risk Assessment
+What are the symptoms of cholesterol?,The symptoms of cholesterol include: high levels of cholesterol in the blood.,Disease Symptoms
+What are cholesterol symptoms?,Symptoms of cholesterol include: high levels of cholesterol in the blood.,Disease Symptoms
+How is cholesterol treated?,"cholesterol can be treated with: diet,exercise,medication.",Treatment & Cure
+What is the treatment for cholesterol?,"Treatment for cholesterol includes: diet,exercise,medication.",Treatment & Cure
+Which doctor should I see for cholesterol?,"For cholesterol, you should consult: cardiologist.",Medical Consultation
+What is the risk level of cholesterol?,cholesterol has a varies depending on the level of cholesterol risk level.,Risk Assessment
+What are the symptoms of common cold?,"The symptoms of common cold include: runny nose,sneezing,sore throat,cough,congestion.",Disease Symptoms
+What are common cold symptoms?,"Symptoms of common cold include: runny nose,sneezing,sore throat,cough,congestion.",Disease Symptoms
+How is common cold treated?,"common cold can be treated with: over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for common cold?,"Treatment for common cold includes: over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for common cold?,"For common cold, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of common cold?,common cold has a low risk level.,Risk Assessment
+What are the symptoms of conjunctivitis?,"The symptoms of conjunctivitis include: red,itchy,watery eyes.",Disease Symptoms
+What are conjunctivitis symptoms?,"Symptoms of conjunctivitis include: red,itchy,watery eyes.",Disease Symptoms
+How is conjunctivitis treated?,"conjunctivitis can be treated with: over-the-counter medications,warm compresses.",Treatment & Cure
+What is the treatment for conjunctivitis?,"Treatment for conjunctivitis includes: over-the-counter medications,warm compresses.",Treatment & Cure
+Which doctor should I see for conjunctivitis?,"For conjunctivitis, you should consult: family doctor,ophthalmologist.",Medical Consultation
+What is the risk level of conjunctivitis?,conjunctivitis has a low risk level.,Risk Assessment
+What are the symptoms of depression?,"The symptoms of depression include: sadness,hopelessness,loss of interest in activities,changes in appetite,sleep,energy levels.",Disease Symptoms
+What are depression symptoms?,"Symptoms of depression include: sadness,hopelessness,loss of interest in activities,changes in appetite,sleep,energy levels.",Disease Symptoms
+How is depression treated?,"depression can be treated with: treatment for depression may include medication,therapy,combination of both.",Treatment & Cure
+What is the treatment for depression?,"Treatment for depression includes: treatment for depression may include medication,therapy,combination of both.",Treatment & Cure
+Which doctor should I see for depression?,"For depression, you should consult: psychologist,psychiatrist.",Medical Consultation
+What is the risk level of depression?,depression has a varies risk level.,Risk Assessment
+What are the symptoms of diarrhea?,"The symptoms of diarrhea include: loose,watery stools.",Disease Symptoms
+What are diarrhea symptoms?,"Symptoms of diarrhea include: loose,watery stools.",Disease Symptoms
+How is diarrhea treated?,"diarrhea can be treated with: over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for diarrhea?,"Treatment for diarrhea includes: over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for diarrhea?,"For diarrhea, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of diarrhea?,diarrhea has a low risk level.,Risk Assessment
+What are the symptoms of eating disorder?,The symptoms of eating disorder include: disturbance in eating behavior that can lead to serious health problems.,Disease Symptoms
+What are eating disorder symptoms?,Symptoms of eating disorder include: disturbance in eating behavior that can lead to serious health problems.,Disease Symptoms
+How is eating disorder treated?,"eating disorder can be treated with: treatment for eating disorders may include therapy,medication,support groups.",Treatment & Cure
+What is the treatment for eating disorder?,"Treatment for eating disorder includes: treatment for eating disorders may include therapy,medication,support groups.",Treatment & Cure
+Which doctor should I see for eating disorder?,"For eating disorder, you should consult: psychologist,psychiatrist.",Medical Consultation
+What is the risk level of eating disorder?,eating disorder has a varies depending on the type of eating disorder risk level.,Risk Assessment
+What are the symptoms of epilepsy?,The symptoms of epilepsy include: seizures.,Disease Symptoms
+What are epilepsy symptoms?,Symptoms of epilepsy include: seizures.,Disease Symptoms
+How is epilepsy treated?,"epilepsy can be treated with: medication,surgery.",Treatment & Cure
+What is the treatment for epilepsy?,"Treatment for epilepsy includes: medication,surgery.",Treatment & Cure
+Which doctor should I see for epilepsy?,"For epilepsy, you should consult: neurologist.",Medical Consultation
+What is the risk level of epilepsy?,epilepsy has a varies depending on the type of epilepsy risk level.,Risk Assessment
+What are the symptoms of fever?,The symptoms of fever include: elevated body temperature.,Disease Symptoms
+What are fever symptoms?,Symptoms of fever include: elevated body temperature.,Disease Symptoms
+How is fever treated?,"fever can be treated with: over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for fever?,"Treatment for fever includes: over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for fever?,"For fever, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of fever?,fever has a low risk level.,Risk Assessment
+What are the symptoms of food poisoning?,"The symptoms of food poisoning include: nausea,vomiting,diarrhea,abdominal cramps.",Disease Symptoms
+What are food poisoning symptoms?,"Symptoms of food poisoning include: nausea,vomiting,diarrhea,abdominal cramps.",Disease Symptoms
+How is food poisoning treated?,"food poisoning can be treated with: over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for food poisoning?,"Treatment for food poisoning includes: over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for food poisoning?,"For food poisoning, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of food poisoning?,food poisoning has a low risk level.,Risk Assessment
+What are the symptoms of gallstones?,"The symptoms of gallstones include: pain in the upper right abdomen,nausea,vomiting,fever.",Disease Symptoms
+What are gallstones symptoms?,"Symptoms of gallstones include: pain in the upper right abdomen,nausea,vomiting,fever.",Disease Symptoms
+How is gallstones treated?,gallstones can be treated with: surgery.,Treatment & Cure
+What is the treatment for gallstones?,Treatment for gallstones includes: surgery.,Treatment & Cure
+Which doctor should I see for gallstones?,"For gallstones, you should consult: surgeon.",Medical Consultation
+What is the risk level of gallstones?,gallstones has a high risk level.,Risk Assessment
+What are the symptoms of gonorrhea?,"The symptoms of gonorrhea include: sexually transmitted infection that can cause burning during urination,discharge from the penis or vagina,pain in the lower abdomen.",Disease Symptoms
+What are gonorrhea symptoms?,"Symptoms of gonorrhea include: sexually transmitted infection that can cause burning during urination,discharge from the penis or vagina,pain in the lower abdomen.",Disease Symptoms
+How is gonorrhea treated?,gonorrhea can be treated with: antibiotics.,Treatment & Cure
+What is the treatment for gonorrhea?,Treatment for gonorrhea includes: antibiotics.,Treatment & Cure
+Which doctor should I see for gonorrhea?,"For gonorrhea, you should consult: urologist,gynecologist.",Medical Consultation
+What is the risk level of gonorrhea?,gonorrhea has a high risk level.,Risk Assessment
+What are the symptoms of heart disease?,"The symptoms of heart disease include: chest pain,shortness of breath,fatigue,dizziness,fainting.",Disease Symptoms
+What are heart disease symptoms?,"Symptoms of heart disease include: chest pain,shortness of breath,fatigue,dizziness,fainting.",Disease Symptoms
+How is heart disease treated?,"heart disease can be treated with: treatment for heart disease may include medication,lifestyle changes,surgery.",Treatment & Cure
+What is the treatment for heart disease?,"Treatment for heart disease includes: treatment for heart disease may include medication,lifestyle changes,surgery.",Treatment & Cure
+Which doctor should I see for heart disease?,"For heart disease, you should consult: cardiologist.",Medical Consultation
+What is the risk level of heart disease?,heart disease has a high risk level.,Risk Assessment
+What are the symptoms of hepatitis?,The symptoms of hepatitis include: inflammation of the liver.,Disease Symptoms
+What are hepatitis symptoms?,Symptoms of hepatitis include: inflammation of the liver.,Disease Symptoms
+How is hepatitis treated?,"hepatitis can be treated with: treatment for hepatitis may include medication,rest,lifestyle changes.",Treatment & Cure
+What is the treatment for hepatitis?,"Treatment for hepatitis includes: treatment for hepatitis may include medication,rest,lifestyle changes.",Treatment & Cure
+Which doctor should I see for hepatitis?,"For hepatitis, you should consult: gastroenterologist.",Medical Consultation
+What is the risk level of hepatitis?,hepatitis has a varies depending on the type of hepatitis risk level.,Risk Assessment
+What are the symptoms of herpes?,"The symptoms of herpes include: sexually transmitted infection that can cause blisters on the genitals,mouth,other parts of the body.",Disease Symptoms
+What are herpes symptoms?,"Symptoms of herpes include: sexually transmitted infection that can cause blisters on the genitals,mouth,other parts of the body.",Disease Symptoms
+How is herpes treated?,"herpes can be treated with: there is no cure for herpes,but there are treatments that can help manage the symptoms.",Treatment & Cure
+What is the treatment for herpes?,"Treatment for herpes includes: there is no cure for herpes,but there are treatments that can help manage the symptoms.",Treatment & Cure
+Which doctor should I see for herpes?,"For herpes, you should consult: urologist,gynecologist.",Medical Consultation
+What is the risk level of herpes?,herpes has a high risk level.,Risk Assessment
+What are the symptoms of influenza?,"The symptoms of influenza include: fever,cough,sore throat,runny or stuffy nose,muscle aches,headache,fatigue.",Disease Symptoms
+What are influenza symptoms?,"Symptoms of influenza include: fever,cough,sore throat,runny or stuffy nose,muscle aches,headache,fatigue.",Disease Symptoms
+How is influenza treated?,"influenza can be treated with: over-the-counter medications,rest,fluids.",Treatment & Cure
+What is the treatment for influenza?,"Treatment for influenza includes: over-the-counter medications,rest,fluids.",Treatment & Cure
+Which doctor should I see for influenza?,"For influenza, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of influenza?,influenza has a low risk level.,Risk Assessment
+What are the symptoms of irritable bowel syndrome (ibs)?,"The symptoms of irritable bowel syndrome (ibs) include: abdominal pain,bloating,constipation,diarrhea.",Disease Symptoms
+What are irritable bowel syndrome (ibs) symptoms?,"Symptoms of irritable bowel syndrome (ibs) include: abdominal pain,bloating,constipation,diarrhea.",Disease Symptoms
+How is irritable bowel syndrome (ibs) treated?,"irritable bowel syndrome (ibs) can be treated with: treatment for ibs may include diet,lifestyle changes,medication.",Treatment & Cure
+What is the treatment for irritable bowel syndrome (ibs)?,"Treatment for irritable bowel syndrome (ibs) includes: treatment for ibs may include diet,lifestyle changes,medication.",Treatment & Cure
+Which doctor should I see for irritable bowel syndrome (ibs)?,"For irritable bowel syndrome (ibs), you should consult: family doctor,gastroenterologist.",Medical Consultation
+What is the risk level of irritable bowel syndrome (ibs)?,irritable bowel syndrome (ibs) has a varies risk level.,Risk Assessment
+What are the symptoms of kidney stones?,"The symptoms of kidney stones include: pain in the lower back or side,nausea,vomiting,blood in the urine.",Disease Symptoms
+What are kidney stones symptoms?,"Symptoms of kidney stones include: pain in the lower back or side,nausea,vomiting,blood in the urine.",Disease Symptoms
+How is kidney stones treated?,kidney stones can be treated with: surgery.,Treatment & Cure
+What is the treatment for kidney stones?,Treatment for kidney stones includes: surgery.,Treatment & Cure
+Which doctor should I see for kidney stones?,"For kidney stones, you should consult: urologist.",Medical Consultation
+What is the risk level of kidney stones?,kidney stones has a high risk level.,Risk Assessment
+What are the symptoms of lung cancer?,"The symptoms of lung cancer include: cough that does not go away,shortness of breath,chest pain,unexplained weight loss,fatigue,blood in the sputum.",Disease Symptoms
+What are lung cancer symptoms?,"Symptoms of lung cancer include: cough that does not go away,shortness of breath,chest pain,unexplained weight loss,fatigue,blood in the sputum.",Disease Symptoms
+How is lung cancer treated?,"lung cancer can be treated with: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+What is the treatment for lung cancer?,"Treatment for lung cancer includes: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+Which doctor should I see for lung cancer?,"For lung cancer, you should consult: oncologist.",Medical Consultation
+What is the risk level of lung cancer?,lung cancer has a high risk level.,Risk Assessment
+What are the symptoms of malaria?,"The symptoms of malaria include: fever,chills,sweating,headache,muscle aches,fatigue,vomiting,diarrhea.",Disease Symptoms
+What are malaria symptoms?,"Symptoms of malaria include: fever,chills,sweating,headache,muscle aches,fatigue,vomiting,diarrhea.",Disease Symptoms
+How is malaria treated?,malaria can be treated with: antimalarial drugs.,Treatment & Cure
+What is the treatment for malaria?,Treatment for malaria includes: antimalarial drugs.,Treatment & Cure
+Which doctor should I see for malaria?,"For malaria, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of malaria?,malaria has a high risk level.,Risk Assessment
+What are the symptoms of measles?,"The symptoms of measles include: fever,cough,runny nose,red eyes,sore throat,rash.",Disease Symptoms
+What are measles symptoms?,"Symptoms of measles include: fever,cough,runny nose,red eyes,sore throat,rash.",Disease Symptoms
+How is measles treated?,measles can be treated with: measles vaccine.,Treatment & Cure
+What is the treatment for measles?,Treatment for measles includes: measles vaccine.,Treatment & Cure
+Which doctor should I see for measles?,"For measles, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of measles?,measles has a high risk level.,Risk Assessment
+What are the symptoms of meningitis?,"The symptoms of meningitis include: fever,headache,stiff neck,nausea,vomiting,sensitivity to light.",Disease Symptoms
+What are meningitis symptoms?,"Symptoms of meningitis include: fever,headache,stiff neck,nausea,vomiting,sensitivity to light.",Disease Symptoms
+How is meningitis treated?,meningitis can be treated with: antibiotics.,Treatment & Cure
+What is the treatment for meningitis?,Treatment for meningitis includes: antibiotics.,Treatment & Cure
+Which doctor should I see for meningitis?,"For meningitis, you should consult: neurologist,neurosurgeon.",Medical Consultation
+What is the risk level of meningitis?,meningitis has a high risk level.,Risk Assessment
+What are the symptoms of mononucleosis?,"The symptoms of mononucleosis include: fever,sore throat,fatigue,swollen lymph nodes,rash.",Disease Symptoms
+What are mononucleosis symptoms?,"Symptoms of mononucleosis include: fever,sore throat,fatigue,swollen lymph nodes,rash.",Disease Symptoms
+How is mononucleosis treated?,"mononucleosis can be treated with: there is no cure for mononucleosis,but symptoms can be treated with rest,fluids,over-the-counter medications.",Treatment & Cure
+What is the treatment for mononucleosis?,"Treatment for mononucleosis includes: there is no cure for mononucleosis,but symptoms can be treated with rest,fluids,over-the-counter medications.",Treatment & Cure
+Which doctor should I see for mononucleosis?,"For mononucleosis, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of mononucleosis?,mononucleosis has a low risk level.,Risk Assessment
+What are the symptoms of rabies?,"The symptoms of rabies include: fever,headache,muscle aches,tingling at the bite site,difficulty swallowing,hydrophobia,aerophobia.",Disease Symptoms
+What are rabies symptoms?,"Symptoms of rabies include: fever,headache,muscle aches,tingling at the bite site,difficulty swallowing,hydrophobia,aerophobia.",Disease Symptoms
+How is rabies treated?,rabies can be treated with: rabies vaccine.,Treatment & Cure
+What is the treatment for rabies?,Treatment for rabies includes: rabies vaccine.,Treatment & Cure
+Which doctor should I see for rabies?,"For rabies, you should consult: doctor,urgent care.",Medical Consultation
+What is the risk level of rabies?,rabies has a high risk level.,Risk Assessment
+What are the symptoms of salmonella?,"The symptoms of salmonella include: fever,diarrhea,abdominal cramps,nausea,vomiting.",Disease Symptoms
+What are salmonella symptoms?,"Symptoms of salmonella include: fever,diarrhea,abdominal cramps,nausea,vomiting.",Disease Symptoms
+How is salmonella treated?,salmonella can be treated with: antibiotics.,Treatment & Cure
+What is the treatment for salmonella?,Treatment for salmonella includes: antibiotics.,Treatment & Cure
+Which doctor should I see for salmonella?,"For salmonella, you should consult: family doctor,urgent care.",Medical Consultation
+What is the risk level of salmonella?,salmonella has a low risk level.,Risk Assessment
+What are the symptoms of shingles?,The symptoms of shingles include: painful rash that follows nerve path.,Disease Symptoms
+What are shingles symptoms?,Symptoms of shingles include: painful rash that follows nerve path.,Disease Symptoms
+How is shingles treated?,shingles can be treated with: antiviral medication.,Treatment & Cure
+What is the treatment for shingles?,Treatment for shingles includes: antiviral medication.,Treatment & Cure
+Which doctor should I see for shingles?,"For shingles, you should consult: family doctor,dermatologist.",Medical Consultation
+What is the risk level of shingles?,shingles has a low risk level.,Risk Assessment
+What are the symptoms of tuberculosis (tb)?,"The symptoms of tuberculosis (tb) include: cough that does not go away,fever,night sweats,weight loss,fatigue,chest pain.",Disease Symptoms
+What are tuberculosis (tb) symptoms?,"Symptoms of tuberculosis (tb) include: cough that does not go away,fever,night sweats,weight loss,fatigue,chest pain.",Disease Symptoms
+How is tuberculosis (tb) treated?,tuberculosis (tb) can be treated with: antibiotics.,Treatment & Cure
+What is the treatment for tuberculosis (tb)?,Treatment for tuberculosis (tb) includes: antibiotics.,Treatment & Cure
+Which doctor should I see for tuberculosis (tb)?,"For tuberculosis (tb), you should consult: family doctor,pulmonologist.",Medical Consultation
+What is the risk level of tuberculosis (tb)?,tuberculosis (tb) has a high risk level.,Risk Assessment
+What are the symptoms of urinary tract infection (uti)?,"The symptoms of urinary tract infection (uti) include: painful urination,burning,frequent urination,urgency to urinate,blood in the urine.",Disease Symptoms
+What are urinary tract infection (uti) symptoms?,"Symptoms of urinary tract infection (uti) include: painful urination,burning,frequent urination,urgency to urinate,blood in the urine.",Disease Symptoms
+How is urinary tract infection (uti) treated?,urinary tract infection (uti) can be treated with: antibiotics.,Treatment & Cure
+What is the treatment for urinary tract infection (uti)?,Treatment for urinary tract infection (uti) includes: antibiotics.,Treatment & Cure
+Which doctor should I see for urinary tract infection (uti)?,"For urinary tract infection (uti), you should consult: urologist.",Medical Consultation
+What is the risk level of urinary tract infection (uti)?,urinary tract infection (uti) has a low risk level.,Risk Assessment
+What are the symptoms of varicose veins?,"The symptoms of varicose veins include: swollen,twisted veins,usually in the legs.",Disease Symptoms
+What are varicose veins symptoms?,"Symptoms of varicose veins include: swollen,twisted veins,usually in the legs.",Disease Symptoms
+How is varicose veins treated?,"varicose veins can be treated with: surgery,compression stockings,lifestyle changes.",Treatment & Cure
+What is the treatment for varicose veins?,"Treatment for varicose veins includes: surgery,compression stockings,lifestyle changes.",Treatment & Cure
+Which doctor should I see for varicose veins?,"For varicose veins, you should consult: vascular surgeon.",Medical Consultation
+What is the risk level of varicose veins?,varicose veins has a varies risk level.,Risk Assessment
+What are the symptoms of warts?,"The symptoms of warts include: raised,rough growths on the skin.",Disease Symptoms
+What are warts symptoms?,"Symptoms of warts include: raised,rough growths on the skin.",Disease Symptoms
+How is warts treated?,"warts can be treated with: over-the-counter medications,prescription medications,cryotherapy,laser therapy.",Treatment & Cure
+What is the treatment for warts?,"Treatment for warts includes: over-the-counter medications,prescription medications,cryotherapy,laser therapy.",Treatment & Cure
+Which doctor should I see for warts?,"For warts, you should consult: dermatologist.",Medical Consultation
+What is the risk level of warts?,warts has a low risk level.,Risk Assessment
+What are the symptoms of yeast infection?,"The symptoms of yeast infection include: itching,burning,discharge from the vaginor penis.",Disease Symptoms
+What are yeast infection symptoms?,"Symptoms of yeast infection include: itching,burning,discharge from the vaginor penis.",Disease Symptoms
+How is yeast infection treated?,"yeast infection can be treated with: over-the-counter medications,prescription medications.",Treatment & Cure
+What is the treatment for yeast infection?,"Treatment for yeast infection includes: over-the-counter medications,prescription medications.",Treatment & Cure
+Which doctor should I see for yeast infection?,"For yeast infection, you should consult: urologist,gynecologist.",Medical Consultation
+What is the risk level of yeast infection?,yeast infection has a low risk level.,Risk Assessment
+What are the symptoms of acanthamoebkeratitis?,"The symptoms of acanthamoebkeratitis include: pain,redness,inflammation in the eye.",Disease Symptoms
+What are acanthamoebkeratitis symptoms?,"Symptoms of acanthamoebkeratitis include: pain,redness,inflammation in the eye.",Disease Symptoms
+How is acanthamoebkeratitis treated?,"acanthamoebkeratitis can be treated with: antibiotics,antifungals,surgery.",Treatment & Cure
+What is the treatment for acanthamoebkeratitis?,"Treatment for acanthamoebkeratitis includes: antibiotics,antifungals,surgery.",Treatment & Cure
+Which doctor should I see for acanthamoebkeratitis?,"For acanthamoebkeratitis, you should consult: ophthalmologist.",Medical Consultation
+What is the risk level of acanthamoebkeratitis?,acanthamoebkeratitis has a low (0.1% risk level.,Risk Assessment
+What are the symptoms of acute appendicitis?,"The symptoms of acute appendicitis include: pain in the lower right abdomen,nausea,vomiting,fever.",Disease Symptoms
+What are acute appendicitis symptoms?,"Symptoms of acute appendicitis include: pain in the lower right abdomen,nausea,vomiting,fever.",Disease Symptoms
+How is acute appendicitis treated?,acute appendicitis can be treated with: appendectomy.,Treatment & Cure
+What is the treatment for acute appendicitis?,Treatment for acute appendicitis includes: appendectomy.,Treatment & Cure
+Which doctor should I see for acute appendicitis?,"For acute appendicitis, you should consult: surgeon.",Medical Consultation
+What is the risk level of acute appendicitis?,acute appendicitis has a high risk level.,Risk Assessment
+What are the symptoms of acute kidney injury (aki)?,The symptoms of acute kidney injury (aki) include: decreased kidney function.,Disease Symptoms
+What are acute kidney injury (aki) symptoms?,Symptoms of acute kidney injury (aki) include: decreased kidney function.,Disease Symptoms
+How is acute kidney injury (aki) treated?,"acute kidney injury (aki) can be treated with: treatment for the underlying cause,such as dehydration,infection,medication side effect.",Treatment & Cure
+What is the treatment for acute kidney injury (aki)?,"Treatment for acute kidney injury (aki) includes: treatment for the underlying cause,such as dehydration,infection,medication side effect.",Treatment & Cure
+Which doctor should I see for acute kidney injury (aki)?,"For acute kidney injury (aki), you should consult: nephrologist.",Medical Consultation
+What is the risk level of acute kidney injury (aki)?,acute kidney injury (aki) has a varies risk level.,Risk Assessment
+What are the symptoms of aortic aneurysm?,"The symptoms of aortic aneurysm include: bulge in the wall of the aorta,the largest artery in the body.",Disease Symptoms
+What are aortic aneurysm symptoms?,"Symptoms of aortic aneurysm include: bulge in the wall of the aorta,the largest artery in the body.",Disease Symptoms
+How is aortic aneurysm treated?,aortic aneurysm can be treated with: surgery.,Treatment & Cure
+What is the treatment for aortic aneurysm?,Treatment for aortic aneurysm includes: surgery.,Treatment & Cure
+Which doctor should I see for aortic aneurysm?,"For aortic aneurysm, you should consult: vascular surgeon.",Medical Consultation
+What is the risk level of aortic aneurysm?,aortic aneurysm has a high risk level.,Risk Assessment
+What are the symptoms of colorectal cancer?,"The symptoms of colorectal cancer include: change in bowel habits,such as diarrhea,constipation,narrowing of the stool,blood in the stool,abdominal pain,unexplained weight loss.",Disease Symptoms
+What are colorectal cancer symptoms?,"Symptoms of colorectal cancer include: change in bowel habits,such as diarrhea,constipation,narrowing of the stool,blood in the stool,abdominal pain,unexplained weight loss.",Disease Symptoms
+How is colorectal cancer treated?,"colorectal cancer can be treated with: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+What is the treatment for colorectal cancer?,"Treatment for colorectal cancer includes: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+Which doctor should I see for colorectal cancer?,"For colorectal cancer, you should consult: gastroenterologist.",Medical Consultation
+What is the risk level of colorectal cancer?,colorectal cancer has a high risk level.,Risk Assessment
+What are the symptoms of dementia?,"The symptoms of dementia include: memory loss,confusion,difficulty thinking,changes in personality or behavior.",Disease Symptoms
+What are dementia symptoms?,"Symptoms of dementia include: memory loss,confusion,difficulty thinking,changes in personality or behavior.",Disease Symptoms
+How is dementia treated?,"dementia can be treated with: there is no cure for dementia,but there are treatments that can help manage the symptoms.",Treatment & Cure
+What is the treatment for dementia?,"Treatment for dementia includes: there is no cure for dementia,but there are treatments that can help manage the symptoms.",Treatment & Cure
+Which doctor should I see for dementia?,"For dementia, you should consult: neurologist.",Medical Consultation
+What is the risk level of dementia?,dementia has a varies risk level.,Risk Assessment
+What are the symptoms of erectile dysfunction?,"The symptoms of erectile dysfunction include: difficulty getting,keeping an erection.",Disease Symptoms
+What are erectile dysfunction symptoms?,"Symptoms of erectile dysfunction include: difficulty getting,keeping an erection.",Disease Symptoms
+How is erectile dysfunction treated?,"erectile dysfunction can be treated with: medication,lifestyle changes,surgery.",Treatment & Cure
+What is the treatment for erectile dysfunction?,"Treatment for erectile dysfunction includes: medication,lifestyle changes,surgery.",Treatment & Cure
+Which doctor should I see for erectile dysfunction?,"For erectile dysfunction, you should consult: urologist.",Medical Consultation
+What is the risk level of erectile dysfunction?,erectile dysfunction has a varies risk level.,Risk Assessment
+What are the symptoms of fibromyalgi?,"The symptoms of fibromyalgi include: widespread pain,fatigue,tenderness.",Disease Symptoms
+What are fibromyalgi symptoms?,"Symptoms of fibromyalgi include: widespread pain,fatigue,tenderness.",Disease Symptoms
+How is fibromyalgi treated?,"fibromyalgi can be treated with: medication,lifestyle changes.",Treatment & Cure
+What is the treatment for fibromyalgi?,"Treatment for fibromyalgi includes: medication,lifestyle changes.",Treatment & Cure
+Which doctor should I see for fibromyalgi?,"For fibromyalgi, you should consult: rheumatologist.",Medical Consultation
+What is the risk level of fibromyalgi?,fibromyalgi has a varies risk level.,Risk Assessment
+What are the symptoms of glaucoma?,"The symptoms of glaucoma include: increased pressure in the eye that can damage the optic nerve,lead to vision loss.",Disease Symptoms
+What are glaucoma symptoms?,"Symptoms of glaucoma include: increased pressure in the eye that can damage the optic nerve,lead to vision loss.",Disease Symptoms
+How is glaucoma treated?,"glaucoma can be treated with: medication,surgery.",Treatment & Cure
+What is the treatment for glaucoma?,"Treatment for glaucoma includes: medication,surgery.",Treatment & Cure
+Which doctor should I see for glaucoma?,"For glaucoma, you should consult: ophthalmologist.",Medical Consultation
+What is the risk level of glaucoma?,glaucoma has a varies risk level.,Risk Assessment
+What are the symptoms of heart failure?,The symptoms of heart failure include: condition in which the heart cannot pump blood as well as it should.,Disease Symptoms
+What are heart failure symptoms?,Symptoms of heart failure include: condition in which the heart cannot pump blood as well as it should.,Disease Symptoms
+How is heart failure treated?,"heart failure can be treated with: medication,lifestyle changes,surgery.",Treatment & Cure
+What is the treatment for heart failure?,"Treatment for heart failure includes: medication,lifestyle changes,surgery.",Treatment & Cure
+Which doctor should I see for heart failure?,"For heart failure, you should consult: cardiologist.",Medical Consultation
+What is the risk level of heart failure?,heart failure has a high risk level.,Risk Assessment
+What are the symptoms of kidney disease?,The symptoms of kidney disease include: damage to the kidneys that can lead to kidney failure.,Disease Symptoms
+What are kidney disease symptoms?,Symptoms of kidney disease include: damage to the kidneys that can lead to kidney failure.,Disease Symptoms
+How is kidney disease treated?,"kidney disease can be treated with: treatment for the underlying cause,such as high blood pressure,diabetes,an infection.",Treatment & Cure
+What is the treatment for kidney disease?,"Treatment for kidney disease includes: treatment for the underlying cause,such as high blood pressure,diabetes,an infection.",Treatment & Cure
+Which doctor should I see for kidney disease?,"For kidney disease, you should consult: nephrologist.",Medical Consultation
+What is the risk level of kidney disease?,kidney disease has a varies risk level.,Risk Assessment
+What are the symptoms of lung disease?,"The symptoms of lung disease include: condition that affects the lungs,can make it difficult to breathe.",Disease Symptoms
+What are lung disease symptoms?,"Symptoms of lung disease include: condition that affects the lungs,can make it difficult to breathe.",Disease Symptoms
+How is lung disease treated?,"lung disease can be treated with: treatment for the underlying cause,such as asthma,chronic obstructive pulmonary disease (copd),pneumonia.",Treatment & Cure
+What is the treatment for lung disease?,"Treatment for lung disease includes: treatment for the underlying cause,such as asthma,chronic obstructive pulmonary disease (copd),pneumonia.",Treatment & Cure
+Which doctor should I see for lung disease?,"For lung disease, you should consult: pulmonologist.",Medical Consultation
+What is the risk level of lung disease?,lung disease has a varies risk level.,Risk Assessment
+What are the symptoms of parkinson's disease?,"The symptoms of parkinson's disease include: tremors,slow movement,stiffness,difficulty with balance,coordination.",Disease Symptoms
+What are parkinson's disease symptoms?,"Symptoms of parkinson's disease include: tremors,slow movement,stiffness,difficulty with balance,coordination.",Disease Symptoms
+How is parkinson's disease treated?,"parkinson's disease can be treated with: medication,lifestyle changes.",Treatment & Cure
+What is the treatment for parkinson's disease?,"Treatment for parkinson's disease includes: medication,lifestyle changes.",Treatment & Cure
+Which doctor should I see for parkinson's disease?,"For parkinson's disease, you should consult: neurologist.",Medical Consultation
+What is the risk level of parkinson's disease?,parkinson's disease has a varies risk level.,Risk Assessment
+What are the symptoms of peptic ulcer disease?,"The symptoms of peptic ulcer disease include: pain in the upper abdomen,indigestion,nausea,vomiting.",Disease Symptoms
+What are peptic ulcer disease symptoms?,"Symptoms of peptic ulcer disease include: pain in the upper abdomen,indigestion,nausea,vomiting.",Disease Symptoms
+How is peptic ulcer disease treated?,"peptic ulcer disease can be treated with: medication,lifestyle changes,surgery.",Treatment & Cure
+What is the treatment for peptic ulcer disease?,"Treatment for peptic ulcer disease includes: medication,lifestyle changes,surgery.",Treatment & Cure
+Which doctor should I see for peptic ulcer disease?,"For peptic ulcer disease, you should consult: gastroenterologist.",Medical Consultation
+What is the risk level of peptic ulcer disease?,peptic ulcer disease has a varies risk level.,Risk Assessment
+What are the symptoms of peripheral artery disease?,"The symptoms of peripheral artery disease include: pain,numbness,tingling in the arms or legs.",Disease Symptoms
+What are peripheral artery disease symptoms?,"Symptoms of peripheral artery disease include: pain,numbness,tingling in the arms or legs.",Disease Symptoms
+How is peripheral artery disease treated?,"peripheral artery disease can be treated with: medication,lifestyle changes,surgery.",Treatment & Cure
+What is the treatment for peripheral artery disease?,"Treatment for peripheral artery disease includes: medication,lifestyle changes,surgery.",Treatment & Cure
+Which doctor should I see for peripheral artery disease?,"For peripheral artery disease, you should consult: vascular surgeon.",Medical Consultation
+What is the risk level of peripheral artery disease?,peripheral artery disease has a varies risk level.,Risk Assessment
+What are the symptoms of prostate cancer?,"The symptoms of prostate cancer include: difficulty urinating,blood in the urine,pain in the back or hips,erectile dysfunction.",Disease Symptoms
+What are prostate cancer symptoms?,"Symptoms of prostate cancer include: difficulty urinating,blood in the urine,pain in the back or hips,erectile dysfunction.",Disease Symptoms
+How is prostate cancer treated?,"prostate cancer can be treated with: surgery,radiation therapy,hormone therapy.",Treatment & Cure
+What is the treatment for prostate cancer?,"Treatment for prostate cancer includes: surgery,radiation therapy,hormone therapy.",Treatment & Cure
+Which doctor should I see for prostate cancer?,"For prostate cancer, you should consult: urologist.",Medical Consultation
+What is the risk level of prostate cancer?,prostate cancer has a high risk level.,Risk Assessment
+What are the symptoms of rheumatoid arthritis?,"The symptoms of rheumatoid arthritis include: pain,swelling,stiffness in the joints.",Disease Symptoms
+What are rheumatoid arthritis symptoms?,"Symptoms of rheumatoid arthritis include: pain,swelling,stiffness in the joints.",Disease Symptoms
+How is rheumatoid arthritis treated?,"rheumatoid arthritis can be treated with: medication,lifestyle changes.",Treatment & Cure
+What is the treatment for rheumatoid arthritis?,"Treatment for rheumatoid arthritis includes: medication,lifestyle changes.",Treatment & Cure
+Which doctor should I see for rheumatoid arthritis?,"For rheumatoid arthritis, you should consult: rheumatologist.",Medical Consultation
+What is the risk level of rheumatoid arthritis?,rheumatoid arthritis has a varies risk level.,Risk Assessment
+What are the symptoms of stomach cancer?,"The symptoms of stomach cancer include: pain in the upper abdomen,indigestion,nausea,vomiting,weight loss.",Disease Symptoms
+What are stomach cancer symptoms?,"Symptoms of stomach cancer include: pain in the upper abdomen,indigestion,nausea,vomiting,weight loss.",Disease Symptoms
+How is stomach cancer treated?,"stomach cancer can be treated with: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+What is the treatment for stomach cancer?,"Treatment for stomach cancer includes: surgery,chemotherapy,radiation therapy.",Treatment & Cure
+Which doctor should I see for stomach cancer?,"For stomach cancer, you should consult: gastroenterologist.",Medical Consultation
+What is the risk level of stomach cancer?,stomach cancer has a high risk level.,Risk Assessment
+What are the symptoms of thyroid cancer?,"The symptoms of thyroid cancer include: lump in the neck,hoarseness,fatigue,weight loss,unexplained heat intolerance,sensitivity to cold.",Disease Symptoms
+What are thyroid cancer symptoms?,"Symptoms of thyroid cancer include: lump in the neck,hoarseness,fatigue,weight loss,unexplained heat intolerance,sensitivity to cold.",Disease Symptoms
+How is thyroid cancer treated?,"thyroid cancer can be treated with: surgery,radiation therapy,hormone therapy.",Treatment & Cure
+What is the treatment for thyroid cancer?,"Treatment for thyroid cancer includes: surgery,radiation therapy,hormone therapy.",Treatment & Cure
+Which doctor should I see for thyroid cancer?,"For thyroid cancer, you should consult: endocrinologist.",Medical Consultation
+What is the risk level of thyroid cancer?,thyroid cancer has a high risk level.,Risk Assessment
+What are the symptoms of ulcerative colitis?,"The symptoms of ulcerative colitis include: diarrhea,bloody stool,abdominal pain,weight loss.",Disease Symptoms
+What are ulcerative colitis symptoms?,"Symptoms of ulcerative colitis include: diarrhea,bloody stool,abdominal pain,weight loss.",Disease Symptoms
+How is ulcerative colitis treated?,"ulcerative colitis can be treated with: medication,surgery.",Treatment & Cure
+What is the treatment for ulcerative colitis?,"Treatment for ulcerative colitis includes: medication,surgery.",Treatment & Cure
+Which doctor should I see for ulcerative colitis?,"For ulcerative colitis, you should consult: gastroenterologist.",Medical Consultation
+What is the risk level of ulcerative colitis?,ulcerative colitis has a varies risk level.,Risk Assessment
+What are the symptoms of atopic dermatitis?,"The symptoms of atopic dermatitis include: itchy,red,inflamed skin.",Disease Symptoms
+What are atopic dermatitis symptoms?,"Symptoms of atopic dermatitis include: itchy,red,inflamed skin.",Disease Symptoms
+How is atopic dermatitis treated?,"atopic dermatitis can be treated with: medication,lifestyle changes.",Treatment & Cure
+What is the treatment for atopic dermatitis?,"Treatment for atopic dermatitis includes: medication,lifestyle changes.",Treatment & Cure
+Which doctor should I see for atopic dermatitis?,"For atopic dermatitis, you should consult: dermatologist.",Medical Consultation
+What is the risk level of atopic dermatitis?,atopic dermatitis has a varies risk level.,Risk Assessment
+What are the symptoms of celiac disease?,"The symptoms of celiac disease include: diarrhea,bloating,weight loss,fatigue,abdominal pain.",Disease Symptoms
+What are celiac disease symptoms?,"Symptoms of celiac disease include: diarrhea,bloating,weight loss,fatigue,abdominal pain.",Disease Symptoms
+How is celiac disease treated?,celiac disease can be treated with: gluten-free diet.,Treatment & Cure
+What is the treatment for celiac disease?,Treatment for celiac disease includes: gluten-free diet.,Treatment & Cure
+Which doctor should I see for celiac disease?,"For celiac disease, you should consult: gastroenterologist.",Medical Consultation
+What is the risk level of celiac disease?,celiac disease has a varies risk level.,Risk Assessment
+What are the symptoms of chronic kidney disease?,"The symptoms of chronic kidney disease include: fatigue,shortness of breath,swelling,high blood pressure,changes in urination.",Disease Symptoms
+What are chronic kidney disease symptoms?,"Symptoms of chronic kidney disease include: fatigue,shortness of breath,swelling,high blood pressure,changes in urination.",Disease Symptoms
+How is chronic kidney disease treated?,"chronic kidney disease can be treated with: treatment for the underlying cause,such as high blood pressure,diabetes,an infection.",Treatment & Cure
+What is the treatment for chronic kidney disease?,"Treatment for chronic kidney disease includes: treatment for the underlying cause,such as high blood pressure,diabetes,an infection.",Treatment & Cure
+Which doctor should I see for chronic kidney disease?,"For chronic kidney disease, you should consult: nephrologist.",Medical Consultation
+What is the risk level of chronic kidney disease?,chronic kidney disease has a varies risk level.,Risk Assessment
+What are the symptoms of crohn's disease?,"The symptoms of crohn's disease include: diarrhea,bloody stool,abdominal pain,weight loss.",Disease Symptoms
+What are crohn's disease symptoms?,"Symptoms of crohn's disease include: diarrhea,bloody stool,abdominal pain,weight loss.",Disease Symptoms
+How is crohn's disease treated?,"crohn's disease can be treated with: medication,surgery.",Treatment & Cure
+What is the treatment for crohn's disease?,"Treatment for crohn's disease includes: medication,surgery.",Treatment & Cure
+Which doctor should I see for crohn's disease?,"For crohn's disease, you should consult: gastroenterologist.",Medical Consultation
+What is the risk level of crohn's disease?,crohn's disease has a varies risk level.,Risk Assessment
+What are the symptoms of fibromyalgia?,"The symptoms of fibromyalgia include: widespread pain,fatigue,tenderness.",Disease Symptoms
+What are fibromyalgia symptoms?,"Symptoms of fibromyalgia include: widespread pain,fatigue,tenderness.",Disease Symptoms
+How is fibromyalgia treated?,"fibromyalgia can be treated with: medication,lifestyle changes.",Treatment & Cure
+What is the treatment for fibromyalgia?,"Treatment for fibromyalgia includes: medication,lifestyle changes.",Treatment & Cure
+Which doctor should I see for fibromyalgia?,"For fibromyalgia, you should consult: rheumatologist.",Medical Consultation
+What is the risk level of fibromyalgia?,fibromyalgia has a varies risk level.,Risk Assessment
+What are the symptoms of graves' disease?,"The symptoms of graves' disease include: hyperthyroidism,which is an overactive thyroid.",Disease Symptoms
+What are graves' disease symptoms?,"Symptoms of graves' disease include: hyperthyroidism,which is an overactive thyroid.",Disease Symptoms
+How is graves' disease treated?,"graves' disease can be treated with: medication,surgery.",Treatment & Cure
+What is the treatment for graves' disease?,"Treatment for graves' disease includes: medication,surgery.",Treatment & Cure
+Which doctor should I see for graves' disease?,"For graves' disease, you should consult: endocrinologist.",Medical Consultation
+What is the risk level of graves' disease?,graves' disease has a varies risk level.,Risk Assessment
+What are the symptoms of hashimoto's thyroiditis?,"The symptoms of hashimoto's thyroiditis include: hypothyroidism,which is an underactive thyroid.",Disease Symptoms
+What are hashimoto's thyroiditis symptoms?,"Symptoms of hashimoto's thyroiditis include: hypothyroidism,which is an underactive thyroid.",Disease Symptoms
+How is hashimoto's thyroiditis treated?,hashimoto's thyroiditis can be treated with: medication.,Treatment & Cure
+What is the treatment for hashimoto's thyroiditis?,Treatment for hashimoto's thyroiditis includes: medication.,Treatment & Cure
+Which doctor should I see for hashimoto's thyroiditis?,"For hashimoto's thyroiditis, you should consult: endocrinologist.",Medical Consultation
+What is the risk level of hashimoto's thyroiditis?,hashimoto's thyroiditis has a varies risk level.,Risk Assessment
+What are the symptoms of lupus?,The symptoms of lupus include: chronic autoimmune disease that can affect any part of the body.,Disease Symptoms
+What are lupus symptoms?,Symptoms of lupus include: chronic autoimmune disease that can affect any part of the body.,Disease Symptoms
+How is lupus treated?,"lupus can be treated with: medication,lifestyle changes.",Treatment & Cure
+What is the treatment for lupus?,"Treatment for lupus includes: medication,lifestyle changes.",Treatment & Cure
+Which doctor should I see for lupus?,"For lupus, you should consult: rheumatologist.",Medical Consultation
+What is the risk level of lupus?,lupus has a varies risk level.,Risk Assessment
